@@ -33,6 +33,11 @@ const links = [
     to: "/contact",
     activeClass: "active",
   },
+  {
+    text: "Waivers",
+    to: "/waivers",
+    activeClass: "active",
+  },
 ];
 
 const mobileDialog = ref<HTMLDialogElement>();
@@ -68,7 +73,7 @@ function closeMobileMenu() {
     </p>
 
     <!-- Desktop Navigation -->
-    <ul class="hidden md:flex gap-8">
+    <ul class="hidden min-[50rem]:flex gap-8">
       <li v-for="link of links">
         <RouterLink
           class="nav-link"
@@ -82,9 +87,9 @@ function closeMobileMenu() {
     </ul>
 
     <!-- Mobile Navigation -->
-    <div class="flex-1 md:hidden" />
+    <div class="flex-1 min-[50rem]:hidden" />
     <button
-      class="md:hidden btn btn-base btn-square shrink-0"
+      class="min-[50rem]:hidden btn btn-base btn-square shrink-0"
       aria-label="Open navigation menu"
       @click="openMobileMenu"
     >

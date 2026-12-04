@@ -40,6 +40,10 @@ export const router = createRouter({
           component: () => import("./pages/Contact.vue"),
         },
         {
+          path: "/waivers",
+          component: () => import("./pages/Waivers.vue"),
+        },
+        {
           path: "/:pathMatch(.*)*",
           component: () => import("./pages/NotFound.vue"),
         },

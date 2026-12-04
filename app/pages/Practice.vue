@@ -26,7 +26,7 @@ const defaultMode = window.innerWidth > 768 ? "MONTH" : "AGENDA";
       </p>
       <p>
         Try to arrive 15 minutes early so you have time to change into your
-        swimsuit and meet the team!
+        swimsuit, meet the team, and help setup!
       </p>
       <iframe
         class="h-[100vh] max-h-[50vh] md:mx-0"
