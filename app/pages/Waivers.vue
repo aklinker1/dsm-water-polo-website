@@ -9,7 +9,8 @@ import ContentLayout from "../layouts/ContentLayout.vue";
       must fill out our
       <strong>Waiver</strong> and <strong>Code of Conduct</strong> yearly.
     </p>
-    <div class="flex flex-col p-8 items-center gap-4">
+    <p>Click the links below to fill them out:</p>
+    <div class="flex flex-col px-8 items-center gap-4">
       <a
         class="flex gap-4 p-8 bg-primary/0 hover:bg-primary/10 ring ring-primary/50 hover:ring-primary rounded w-full md:max-w-[50%] items-center transition"
         href="https://docuseal.com/d/BvUhy4ufdRoFPF"
