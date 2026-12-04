@@ -3,7 +3,7 @@ import ContentLayout from "../layouts/ContentLayout.vue";
 </script>
 
 <template>
-  <ContentLayout class="h-[70vh]" title="Waivers">
+  <ContentLayout class="min-h-[70vh]" title="Waivers">
     <p>
       To participate in one of our practices, tournaments, or other events, you
       must fill out our
@@ -11,7 +11,7 @@ import ContentLayout from "../layouts/ContentLayout.vue";
     </p>
     <div class="flex flex-col p-8 items-center gap-4">
       <a
-        class="flex gap-4 p-8 bg-primary/0 hover:bg-primary/10 ring ring-primary/50 hover:ring-primary rounded w-full max-w-[50%] items-center transition"
+        class="flex gap-4 p-8 bg-primary/0 hover:bg-primary/10 ring ring-primary/50 hover:ring-primary rounded w-full md:max-w-[50%] items-center transition"
         href="https://docuseal.com/d/BvUhy4ufdRoFPF"
         target="_blank"
       >
@@ -21,7 +21,7 @@ import ContentLayout from "../layouts/ContentLayout.vue";
         />
       </a>
       <a
-        class="flex gap-4 p-8 bg-primary/0 hover:bg-primary/10 ring ring-primary/50 hover:ring-primary rounded w-full max-w-[50%] items-center transition"
+        class="flex gap-4 p-8 bg-primary/0 hover:bg-primary/10 ring ring-primary/50 hover:ring-primary rounded w-full md:max-w-[50%] items-center transition"
         href="https://docuseal.com/d/qW2qMxfTP7z2A5"
         target="_blank"
       >
